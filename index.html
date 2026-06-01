@@ -1,0 +1,341 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Stackly Finance & Accounting</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- 
+     PAGE: HOME
+ -->
+<div id="pg-home" class="page active">
+
+<!--<div class="ann-bar"><strong>Important:</strong> Calls from Stackly Finance beginning with <strong>1800-STACK</strong> are official and legitimate. Never share your OTP.</div>-->
+
+<nav class="navbar">
+  <div class="logo" onclick="go('home')">
+    <div class="logo-badge">S</div>
+    <div class="logo-name">Stackly<em>.</em></div>
+  </div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li class="has-dd">
+      <!--<a href="dashboard.html">Dashboards <span class="nav-arr">v</span></a>-->
+      <div class="dd-menu">
+        <a href="dashboard.html">Customer Dashboard</a>
+        <a href="admin-dashboard.html">Admin Dashboard</a>
+      </div>
+    </li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas">
+    <button class="btn-ghost" onclick="go('login')">Login</button>
+    <button class="btn-cta" onclick="go('signup')">Open Account</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-pill">* Trusted Finance Partner Since 1974</div>
+    <div class="hero-tabs">
+      <div class="htab on" onclick="htabClick(this)">Accounts</div>
+      <div class="htab" onclick="htabClick(this)">Cards</div>
+      <div class="htab" onclick="htabClick(this)">Loans</div>
+      <div class="htab" onclick="htabClick(this)">Investments</div>
+    </div>
+    <h1>Truth, Trust,<br><i>Transparency</i></h1>
+    <p>Your complete Finance &amp; Accounting partner - from everyday banking to expert tax filing, GST compliance, and wealth management. All in one place.</p>
+    <div class="hero-btns">
+      <button class="hbtn-gold" onclick="go('404')">Get Started Free</button>
+      <button class="hbtn-out" onclick="go('404')">Explore Services</button>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-box">
+      <img src="https://images.unsplash.com/photo-1579621970795-87facc2f976d?w=640&q=70&fm=webp&fit=crop" alt="Finance professional" onerror="this.style.background='#1a3158';this.removeAttribute('src')">
+      <div class="hfloat f1">
+        <span class="hf-lbl">Monthly EMI</span>
+        <span class="hf-val">Rs. 10,748</span>
+        <span class="hf-sub">Home Loan - 20yr</span>
+      </div>
+      <div class="hfloat f2">
+        <span class="hf-lbl">Portfolio Return</span>
+        <span class="hf-val">+12.4%</span>
+        <span class="hf-sub">FY 2024-25</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE STRIP -->
+<!--<div class="sstrip">
+  <div class="sstrip-inner">
+    <div class="stab on" onclick="stabClick(this)"><div class="si">B</div>Savings Account</div>
+    <div class="stab" onclick="stabClick(this)"><div class="si">C</div>Credit Cards</div>
+    <div class="stab" onclick="stabClick(this)"><div class="si">H</div>Home Loan</div>
+    <div class="stab" onclick="stabClick(this)"><div class="si">FD</div>Fixed Deposit</div>
+    <div class="stab" onclick="stabClick(this)"><div class="si">Tax</div>Tax Filing</div>
+    <div class="stab" onclick="stabClick(this)"><div class="si">GST</div>GST Returns</div>
+    <div class="stab" onclick="stabClick(this)"><div class="si">Inv</div>Investments</div>
+  </div>
+</div>--->
+
+<!-- OFFERS -->
+<section class="sec" style="background:#fff">
+  <div class="sec-hd">
+    <div class="hot-badge">Hot Selling</div>
+    <div class="sec-eye">Exclusive Offers</div>
+    <h2 class="sec-title">Offers Tailored for You</h2>
+    <p class="sec-sub">Handpicked products with the best rates and benefits for every financial need.</p>
+  </div>
+  <div class="g3">
+    <div class="ocard">
+      <div class="ocard-img">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=520&q=68&fm=webp&fit=crop" alt="Credit Card">
+        <span class="img-tag">PREMIUM</span>
+      </div>
+      <div class="ocard-body">
+        <h4>Stackly Rewards Credit Card</h4>
+        <p>5% cashback on BookMyShow, 10% off electronics, dining discounts, and 0% forex markup on international spends.</p>
+        <div class="ocard-acts">
+          <button class="bsm-gold" onclick="go('404')">Apply</button>
+          <button class="bsm-out" onclick="go('404')">Details</button>
+        </div>
+      </div>
+    </div>
+    <div class="ocard">
+      <div class="ocard-img">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=520&q=68&fm=webp&fit=crop" alt="Personal Loan">
+        <span class="img-tag">INSTANT</span>
+      </div>
+      <div class="ocard-body">
+        <h4>Personal Loan - Up to Rs. 50L</h4>
+        <p>Instant approval in 10 minutes, minimal documentation. Starting at 10.5% p.a. with flexible tenure up to 7 years.</p>
+        <div class="ocard-acts">
+          <button class="bsm-gold" onclick="go('404')">Apply</button>
+          <button class="bsm-out" onclick="go('404')">Details</button>
+        </div>
+      </div>
+    </div>
+    <div class="ocard">
+      <div class="ocard-img">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=520&q=68&fm=webp&fit=crop" alt="Fixed Deposit">
+        <span class="img-tag">HIGH YIELD</span>
+      </div>
+      <div class="ocard-body">
+        <h4>Fixed Deposit - 8.5% p.a.</h4>
+        <p>Senior Citizen Special FD at 9.0% p.a. Flexible tenures from 7 days to 10 years with auto-renewal.</p>
+        <div class="ocard-acts">
+          <button class="bsm-gold" onclick="go('404')">Apply</button>
+          <button class="bsm-out" onclick="go('404')">Details</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" style="background:var(--cream)">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">What We Offer</div>
+    <h2 class="sec-title">Complete Financial & Accounting Suite</h2>
+    <p class="sec-sub">Everything you need to manage, grow, and protect your money - banking, compliance, and beyond.</p>
+  </div>
+  <div class="g3">
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=420&q=68&fm=webp&fit=crop" alt="Secure Banking"></div><div class="scard-body"><div class="scard-ico">S</div><h4>Secure Banking</h4><p>Advanced encryption, 2FA, and real-time fraud monitoring keep your funds safe around the clock.</p><a class="slink" href="404.html">Learn more -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=420&q=68&fm=webp&fit=crop" alt="Mobile Banking"></div><div class="scard-body"><div class="scard-ico">App</div><h4>Mobile Banking</h4><p>Send money, pay bills, and manage investments on our award-winning mobile application anytime.</p><a class="slink" href="404.html">Learn more -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=420&q=68&fm=webp&fit=crop" alt="Support"></div><div class="scard-body"><div class="scard-ico">24</div><h4>24/7 Expert Support</h4><p>CA experts and relationship managers available round the clock for all your banking and tax queries.</p><a class="slink" href="404.html">Contact us -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=420&q=68&fm=webp&fit=crop" alt="ITR Filing"></div><div class="scard-body"><div class="scard-ico">Tax</div><h4>ITR & Tax Filing</h4><p>AI-assisted forms, auto-filled from AIS data, with expert CA review before final submission.</p><a class="slink" href="404.html">Learn more -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=420&q=68&fm=webp&fit=crop" alt="GST"></div><div class="scard-body"><div class="scard-ico">GST</div><h4>GST Compliance</h4><p>Automate GSTR-1, GSTR-3B, and annual returns with expert reconciliation and notice handling.</p><a class="slink" href="404.html">Learn more -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=420&q=68&fm=webp&fit=crop" alt="Wealth Management"></div><div class="scard-body"><div class="scard-ico">Inv</div><h4>Wealth Management</h4><p>SIPs, bonds, PMS, and goal-based plans curated by SEBI-registered investment advisors.</p><a class="slink" href="404.html">Learn more -></a></div></div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<div class="calc-wrap">
+  <div class="calc-grid">
+    <div>
+      <div class="sec-eye">Plan Your Finances</div>
+      <h2 class="sec-title" style="color:#fff">Loan EMI Calculator</h2>
+      <p style="color:rgba(255,255,255,.62);font-size:.9rem;line-height:1.72;margin-bottom:26px;max-width:380px;">Understand your monthly commitment before you apply. Adjust sliders and see results instantly.</p>
+      <div class="cbox">
+        <div class="cl">Loan Amount</div>
+        <div class="cv" id="lad">Rs. 5,00,000</div>
+        <input type="range" id="la" min="100000" max="5000000" step="50000" value="500000" oninput="calcEMI()">
+        <div class="cl">Tenure</div>
+        <div class="cv" id="tnd">5 Years</div>
+        <input type="range" id="tn" min="1" max="30" step="1" value="5" oninput="calcEMI()">
+        <div class="cl">Interest Rate (p.a.)</div>
+        <div class="cv" id="rd">10.5%</div>
+        <input type="range" id="ra" min="7" max="20" step="0.5" value="10.5" oninput="calcEMI()">
+      </div>
+    </div>
+    <div>
+      <div class="cres">
+        <div class="cres-lbl">Your Monthly EMI</div>
+        <div class="cres-amt" id="emiR">Rs. 10,748</div>
+        <div class="cres-note">Based on your selected parameters</div>
+      </div>
+      <div class="cbreak">
+        <div class="crow"><span class="k">Principal Amount</span><span class="v" id="pd">Rs. 5,00,000</span></div>
+        <div class="crow"><span class="k">Total Interest Payable</span><span class="v" id="id">Rs. 1,44,880</span></div>
+        <div class="crow"><span class="k">Total Amount Payable</span><span class="v" id="td">Rs. 6,44,880</span></div>
+        <div class="crow"><span class="k">Loan Tenure</span><span class="v" id="tnd2">5 Years (60 months)</span></div>
+      </div>
+      <div style="margin-top:20px">
+        <button class="hbtn-gold" onclick="go('404')" style="font-size:.84rem;padding:11px 24px">Apply for Loan -></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY -->
+<section class="sec" style="background:#fff">
+  <div class="why-grid">
+    <div>
+      <div class="sec-eye">Why Stackly</div>
+      <h2 class="sec-title">Why Choose Stackly Finance?</h2>
+      <p class="sec-sub" style="margin-bottom:24px">Five decades of financial excellence, now powered by cutting-edge technology and real human expertise.</p>
+      <div class="why-list">
+        <div class="witem"><div class="wnum">1</div><div><h5>Trusted Brand - 50+ Years</h5><p>A legacy of integrity serving millions of families and businesses across India since 1974.</p></div></div>
+        <div class="witem"><div class="wnum">2</div><div><h5>Competitive Rates on All Products</h5><p>Lower loan interest, higher deposit returns, and zero hidden charges - always transparent.</p></div></div>
+        <div class="witem"><div class="wnum">3</div><div><h5>Instant Approvals Online</h5><p>AI-powered underwriting delivers loan decisions and account openings in under 10 minutes.</p></div></div>
+        <div class="witem"><div class="wnum">4</div><div><h5>Customer-First Philosophy</h5><p>Dedicated relationship managers, CA on-call, and 24/7 support - your financial health is our priority.</p></div></div>
+      </div>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=620&q=68&fm=webp&fit=crop" alt="Our Team" style="width:100%;height:220px;object-fit:cover;border-radius:14px;display:block;margin-bottom:16px">
+      <div class="stats-g">
+        <div class="stat-c"><span class="n">1L+</span><span class="l">Happy Customers</span></div>
+        <div class="stat-c"><span class="n">500+</span><span class="l">Branches Nationwide</span></div>
+        <div class="stat-c"><span class="n">1000+</span><span class="l">ATMs Available</span></div>
+        <div class="stat-c"><span class="n">50+</span><span class="l">Years of Trust</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG PREVIEW -->
+<section class="sec" style="background:var(--cream)">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">Latest Insights</div>
+    <h2 class="sec-title">From Our Blog</h2>
+    <p class="sec-sub">Expert tips on taxes, investments, and personal finance - written by our CA team.</p>
+  </div>
+  <div class="g3">
+    <div class="bcard" onclick="go('404')"><div class="bcard-img"><img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?w=520&q=68&fm=webp&fit=crop" alt="Tax tips"></div><div class="bcard-body"><span class="btag">Tax</span><h4>10 Smart Tax Saving Strategies for FY 2025-26</h4><p>Maximize Section 80C deductions and reduce tax liability legally with expert strategies.</p><div class="bmeta"><span>May 12, 2025</span><span>- 5 min read</span></div></div></div>
+    <div class="bcard" onclick="go('404')"><div class="bcard-img"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=520&q=68&fm=webp&fit=crop" alt="GST"></div><div class="bcard-body"><span class="btag">GST</span><h4>New GST Changes in 2025: What Businesses Must Know</h4><p>Latest GST amendments, e-invoicing thresholds, and compliance deadline updates.</p><div class="bmeta"><span>Apr 28, 2025</span><span>- 7 min read</span></div></div></div>
+    <div class="bcard" onclick="go('404')"><div class="bcard-img"><img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=520&q=68&fm=webp&fit=crop" alt="SIP"></div><div class="bcard-body"><span class="btag">Investment</span><h4>SIP vs Lump Sum: Which Strategy Wins in 2025?</h4><p>Comparing systematic investment plans across different market conditions with real data.</p><div class="bmeta"><span>Apr 10, 2025</span><span>- 6 min read</span></div></div></div>
+  </div>
+  <div style="text-align:center;margin-top:32px">
+    <button class="btn-ghost" onclick="go('404')" style="padding:11px 30px">View All Articles</button>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec" style="background:#fff">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">Customer Stories</div>
+    <h2 class="sec-title">What Our Customers Say</h2>
+  </div>
+  <div class="g3">
+    <div class="tcard"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Excellent service! The mobile app is very user-friendly and the loan approval was done in just 8 minutes. Truly impressed."</p><div class="tauth"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=72&fm=webp&fit=crop&crop=face" alt="Rajesh"><div><div class="taname">Rajesh Kumar</div><div class="tarole">Business Owner, Delhi</div></div></div></div>
+    <div class="tcard"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Stackly's GST filing service saved us 12 hours every month. Their CAs are responsive and always on top of compliance changes."</p><div class="tauth"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=72&fm=webp&fit=crop&crop=face" alt="Priya"><div><div class="taname">Priya Sharma</div><div class="tarole">Founder, Pune</div></div></div></div>
+    <div class="tcard"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Best banking experience I've had. FD rates are unbeatable and my wealth advisor helped me optimize my portfolio perfectly."</p><div class="tauth"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=72&fm=webp&fit=crop&crop=face" alt="Amit"><div><div class="taname">Amit Patel</div><div class="tarole">Senior Engineer, Bengaluru</div></div></div></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec">
+  <div class="cta-inner">
+    <div class="sec-eye">Ready to Begin?</div>
+    <h2 class="sec-title" style="color:#fff;max-width:520px;margin:0 auto 14px">Start Your Financial Journey Today</h2>
+    <p style="color:rgba(255,255,255,.62);font-size:.92rem;max-width:460px;margin:0 auto;line-height:1.72">Join over a lakh customers who trust Stackly Finance for banking, accounting, and everything in between.</p>
+    <div class="cta-btns">
+      <button class="hbtn-gold" onclick="go('404')">Open Free Account</button>
+      <button class="hbtn-out" onclick="go('404')">Talk to an Expert</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>Phone: 1800 1080 (Toll Free)</span>
+        <span>Email: support@stackly.com</span>
+        <span>Address: Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Products</h6>
+      <ul>
+        <li><a href="404.html">Savings Account</a></li>
+        <li><a href="404.html">Credit Cards</a></li>
+        <li><a href="404.html">Loans</a></li>
+        <li><a href="404.html">Fixed Deposits</a></li>
+        <li><a href="404.html">Investments</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Accounting</h6>
+      <ul>
+        <li><a href="404.html">ITR Filing</a></li>
+        <li><a href="404.html">GST Returns</a></li>
+        <li><a href="404.html">Bookkeeping</a></li>
+        <li><a href="404.html">Audit Support</a></li>
+        <li><a href="404.html">Payroll</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+</div><!-- /pg-home -->
+
+
+
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 | Stackly Finance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="error-page">
+  <div class="error-card">
+    <div class="logo" onclick="go('home')" style="justify-content:center;margin-bottom:18px">
+      <div class="logo-badge">S</div>
+      <div class="logo-name">Stackly<em>.</em></div>
+    </div>
+    <span class="error-code">404</span>
+    <h1>Page Not Found</h1>
+    <p>This service page is not available yet. Please return to the home page or contact support for help.</p>
+    <div class="error-actions">
+      <button class="btn-ghost" onclick="goBack()">Back</button>
+      <button class="hbtn-gold" onclick="go('home')">Go Home</button>
+      <button class="btn-ghost" onclick="go('contact')">Contact Support</button>
+    </div>
+  </div>
+</main>
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

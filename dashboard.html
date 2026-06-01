@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Dashboard | Stackly Finance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section class="dash-userbar">
+  <div>
+    <span class="dash-kicker">Signed in as</span>
+    <strong id="dashUserName">Stackly User</strong>
+  </div>
+  <div class="dash-user-actions">
+    <!--<button class="btn-ghost" type="button" onclick="go('home')">Back Home</button>-->
+    <!--<button class="btn-ghost" type="button" onclick="showDashPanel('payments')">Payments</button>-->
+    <span class="role-pill" id="dashUserRole">Customer</span>
+    <button class="btn-ghost" onclick="logout()">Logout</button>
+  </div>
+</section>
+
+<section class="page-hero dash-hero">
+  <div class="ph">
+    <div class="bc"><a href="index.html">Home</a> / Customer Account</div>
+    <h1>Customer <i>Dashboard</i></h1>
+    <p>Balances, spending, investments, transfers, and account settings for customer login.</p>
+  </div>
+</section>
+
+<main class="dash-shell" id="dashboardRoot">
+  <div class="dash-tabs" aria-label="Dashboard sections">
+    <button class="dash-tab active" type="button" data-panel="overview">Overview</button>
+    <button class="dash-tab" type="button" data-panel="charts">Charts</button>
+    <button class="dash-tab" type="button" data-panel="payments">Payments</button>
+    <button class="dash-tab" type="button" data-panel="settings">Settings</button>
+    <button class="dash-tab" type="button" onclick="go('home')">Back Home</button>
+  </div>
+
+  <section class="dash-panel active" id="panel-overview">
+    <div class="dash-metrics">
+      <article class="dash-card">
+        <span>Total Balance</span>
+        <strong>Rs. 12.4L</strong>
+        <small>+8.2% this month</small>
+      </article>
+      <article class="dash-card">
+        <span>Investments</span>
+        <strong>Rs. 1.8L</strong>
+        <small>4 active portfolios</small>
+      </article>
+      <article class="dash-card">
+        <span>Upcoming Payments</span>
+        <strong id="dashRevenue">Rs. 42K</strong>
+        <small id="dashRevenueNote">Bills and EMI due this month</small>
+      </article>
+      <article class="dash-card">
+        <span>Monthly Spend</span>
+        <strong>Rs. 89K</strong>
+        <small>12% below limit</small>
+      </article>
+    </div>
+
+    <div class="dash-grid">
+      <article class="dash-widget span-2">
+        <div class="dash-widget-head">
+          <div>
+            <span class="sec-eye">Graphs</span>
+            <h2>Cash Flow</h2>
+          </div>
+          <button class="bsm-out" type="button" data-toast="Cash flow report refreshed.">Refresh</button>
+        </div>
+        <div class="bar-chart" aria-label="Cash flow graph">
+          <span style="--h:42%"><b>Jan</b></span>
+          <span style="--h:58%"><b>Feb</b></span>
+          <span style="--h:49%"><b>Mar</b></span>
+          <span style="--h:76%"><b>Apr</b></span>
+          <span style="--h:68%"><b>May</b></span>
+          <span style="--h:86%"><b>Jun</b></span>
+        </div>
+      </article>
+
+      <article class="dash-widget">
+        <span class="sec-eye">Quick Actions</span>
+        <div class="action-list">
+          <button type="button" data-toast="Transfer request saved.">Transfer Funds</button>
+          <button type="button" data-toast="Card controls opened.">Manage Cards</button>
+          <button type="button" data-toast="Statement generated.">Download Statement</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="dash-panel" id="panel-charts">
+    <div class="dash-grid">
+      <article class="dash-widget span-2">
+        <div class="dash-widget-head">
+          <div>
+            <span class="sec-eye">Charts</span>
+            <h2>Portfolio Allocation</h2>
+          </div>
+          <span class="role-pill">Balanced</span>
+        </div>
+        <div class="donut-wrap">
+          <div class="donut-chart" aria-hidden="true"></div>
+          <div class="chart-legend">
+            <span><i class="l1"></i>Equity 42%</span>
+            <span><i class="l2"></i>Deposits 31%</span>
+            <span><i class="l3"></i>Bonds 17%</span>
+            <span><i class="l4"></i>Cash 10%</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="dash-widget">
+        <span class="sec-eye">Health</span>
+        <h2>Account Score</h2>
+        <div class="score-ring">92</div>
+        <p class="dash-muted">Excellent cash reserve, low credit usage, and stable monthly inflow.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="dash-panel" id="panel-payments">
+    <div class="dash-grid">
+      <article class="dash-widget">
+        <span class="sec-eye">Payments</span>
+        <h2>Monthly Bills</h2>
+        <label class="dash-label" for="revenueInput">Expected payments this month</label>
+        <input type="range" id="revenueInput" min="2" max="12" value="6" oninput="updateRevenueProjection()">
+        <strong class="dash-big" id="revenueProjection">Rs. 42K</strong>
+        <p class="dash-muted" id="revenueDelta">Based on 6 scheduled payments at current average value.</p>
+      </article>
+
+      <article class="dash-widget span-2">
+        <div class="dash-widget-head">
+          <div>
+            <span class="sec-eye">Transactions</span>
+            <h2>Recent Payments</h2>
+          </div>
+          <button class="bsm-gold" type="button" data-toast="Payment reminder created.">Add Reminder</button>
+        </div>
+        <div class="dash-table">
+          <div><span>Home Loan EMI</span><strong>Rs. 28,000</strong><em>Paid</em></div>
+          <div><span>Credit Card Bill</span><strong>Rs. 12,500</strong><em>Pending</em></div>
+          <div><span>SIP Investment</span><strong>Rs. 8,000</strong><em>Paid</em></div>
+          <div><span>Electricity Bill</span><strong>Rs. 3,200</strong><em>Scheduled</em></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="dash-panel" id="panel-settings">
+    <div class="dash-grid">
+      <article class="dash-widget span-2">
+        <span class="sec-eye">Settings</span>
+        <h2>Profile Preferences</h2>
+        <form class="dash-settings" onsubmit="saveDashboardSettings(event)">
+          <div class="fg2"><label>Display Name</label><input id="dashDisplayName" type="text" placeholder="Stackly User"></div>
+          <div class="fg2"><label>Role</label>
+            <select id="dashSettingsRole">
+              <option value="customer">Customer</option>
+            </select>
+          </div>
+          <label class="dash-check"><input id="dashAlerts" type="checkbox" checked> Enable account and revenue alerts</label>
+          <button class="fsub" type="submit">Save Settings</button>
+        </form>
+      </article>
+
+      <article class="dash-widget">
+        <span class="sec-eye">Security</span>
+        <h2>Login Status</h2>
+        <p class="dash-muted">Your current session is stored locally for this demo dashboard.</p>
+        <button class="btn-ghost" type="button" onclick="logout()">Sign Out</button>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>1800 1080 (Toll Free)</span>
+        <span>support@stackly.com</span>
+        <span>Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Products</h6>
+      <ul>
+        <li><a href="404.html">Savings Account</a></li>
+        <li><a href="404.html">Credit Cards</a></li>
+        <li><a href="404.html">Loans</a></li>
+        <li><a href="404.html">Fixed Deposits</a></li>
+        <li><a href="404.html">Investments</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Accounting</h6>
+      <ul>
+        <li><a href="404.html">ITR Filing</a></li>
+        <li><a href="404.html">GST Returns</a></li>
+        <li><a href="404.html">Bookkeeping</a></li>
+        <li><a href="404.html">Audit Support</a></li>
+        <li><a href="404.html">Payroll</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>-->
+
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

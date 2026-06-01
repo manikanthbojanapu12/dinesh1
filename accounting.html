@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tax & Accounting | Stackly</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- 
+     PAGE: ACCOUNTING
+ -->
+<div id="pg-accounting" class="page">
+<!--<div class="ann-bar"><strong>Important:</strong> Calls from Stackly Finance beginning with <strong>1800-STACK</strong> are official.</div>-->
+<nav class="navbar">
+  <div class="logo" onclick="go('home')">
+    <div class="logo-badge">S</div>
+    <div class="logo-name">Stackly<em>.</em></div>
+  </div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas">
+    <button class="btn-ghost" onclick="go('login')">Login</button>
+    <button class="btn-cta" onclick="go('signup')">Open Account</button>
+  </div>
+</nav>
+<div class="page-hero"><div class="ph"><div class="bc"><a href="index.html">Home</a> > Accounting</div><h1>Tax & <i>Accounting</i></h1><p>Expert CA-assisted ITR filing, GST compliance, bookkeeping, payroll, and audit support - all under one roof.</p></div></div>
+<section class="sec" style="background:#fff"><div class="cgrid"><div><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=560&q=35&fm=webp&fit=crop" alt="ITR Filing"></div><div><div class="sec-eye">ITR Filing</div><h2 class="sec-title">File Your Income Tax Return Accurately</h2><p class="sec-sub">AI-assisted forms with auto-fill from AIS/Form 26AS, expert CA review, and e-verification in under 30 minutes.</p><ul class="flist"><li>Supports all ITR forms (ITR-1 to ITR-7)</li><li>Auto-fill from AIS, Form 26AS & Form 16</li><li>CA review before final submission</li><li>Tax optimization suggestions included</li><li>Deadline reminders & status tracking</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">File ITR Now</button><button class="btn-ghost" onclick="go('404')" style="padding:10px 22px">Talk to CA</button></div></div></div></section>
+<section class="sec" style="background:var(--cream)"><div class="cgrid rev"><div><img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=560&q=35&fm=webp&fit=crop" alt="GST Returns"></div><div><div class="sec-eye">GST Compliance</div><h2 class="sec-title">GST Returns Made Simple</h2><p class="sec-sub">Automate your monthly GSTR-1, GSTR-3B, and annual GSTR-9 filings with reconciliation and expert support.</p><ul class="flist"><li>Auto-reconciliation with GSTR-2B data</li><li>Monthly GSTR-1 & GSTR-3B filing</li><li>Annual GSTR-9 and GSTR-9C</li><li>E-invoice generation & IRN management</li><li>GST notice handling by our specialists</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Get Started</button></div></div></div></section>
+<section class="sec" style="background:#fff"><div class="cgrid"><div><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=560&q=35&fm=webp&fit=crop" alt="Bookkeeping"></div><div><div class="sec-eye">Bookkeeping</div><h2 class="sec-title">Accurate Books, Always Up to Date</h2><p class="sec-sub">We maintain your day-to-day accounts - invoices, expenses, payables, receivables, and monthly MIS reports.</p><ul class="flist"><li>Daily transaction entry & bank reconciliation</li><li>Monthly P&L and Balance Sheet</li><li>Accounts payable & receivable management</li><li>Tally, Zoho Books, or QuickBooks support</li><li>Dedicated bookkeeper assigned to your account</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Get a Quote</button></div></div></div></section>
+<section class="sec" style="background:var(--cream)">
+  <div class="cgrid rev">
+    <div><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=560&q=35&fm=webp&fit=crop" alt="Audit support"></div>
+    <div><div class="sec-eye">Audit & Compliance</div><h2 class="sec-title">Trusted Audit Preparation</h2><p class="sec-sub">Keep your records audit-ready with accurate book-keeping, reconciliation and detailed compliance reports.</p><ul class="flist"><li>Pre-audit reviews and gap analysis</li><li>GST notice response and representation</li><li>Financial statements prepared to audit standards</li><li>Direct CA support for queries</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Request Audit Help</button></div></div>
+  </div>
+</section>
+<section class="sec" style="background:#fff">
+  <div class="cgrid">
+    <div><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=560&q=35&fm=webp&fit=crop" alt="Payroll compliance team"></div>
+    <div><div class="sec-eye">Payroll & TDS</div><h2 class="sec-title">Clean Salary Runs and Statutory Deductions</h2><p class="sec-sub">Run payroll, deduct taxes, generate payslips, and file statutory returns without spreadsheet chaos or last-minute corrections.</p><ul class="flist"><li>Monthly payroll processing with salary registers</li><li>TDS, PF, ESIC, PT, and gratuity calculations</li><li>Form 16, Form 24Q, and employee tax declaration support</li><li>Reimbursement, leave, bonus, and arrear handling</li><li>Payroll reports mapped for accounting entries</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Setup Payroll</button><button class="btn-ghost" onclick="go('404')" style="padding:10px 22px">Ask an Expert</button></div></div>
+  </div>
+</section>
+<section class="sec" style="background:var(--cream)">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">Compliance Calendar</div>
+    <h2 class="sec-title">Stay Ahead of Every Filing Date</h2>
+    <p class="sec-sub">A dedicated compliance calendar keeps tax, GST, ROC, payroll, and audit tasks visible before they become urgent.</p>
+  </div>
+  <div class="g4">
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1434626881859-194d67b2b86f?w=360&q=35&fm=webp&fit=crop" alt="Tax calendar"></div><div class="scard-body"><h4>Income Tax</h4><p>Advance tax estimates, TDS returns, ITR filings, notices, refunds, and rectification support.</p><a class="slink" href="404.html">View Tax Plan -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=360&q=35&fm=webp&fit=crop" alt="GST invoice review"></div><div class="scard-body"><h4>GST Returns</h4><p>Monthly filing, e-invoice checks, input credit reconciliation, and vendor follow-up reports.</p><a class="slink" href="404.html">Track GST -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=360&q=35&fm=webp&fit=crop" alt="Company compliance"></div><div class="scard-body"><h4>ROC Support</h4><p>Annual returns, board documentation, director KYC, and company compliance reminders.</p><a class="slink" href="404.html">Get ROC Help -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=360&q=35&fm=webp&fit=crop" alt="Financial statements"></div><div class="scard-body"><h4>Audit Files</h4><p>Ledgers, confirmations, schedules, fixed asset registers, and working papers prepared on time.</p><a class="slink" href="404.html">Prepare Audit -></a></div></div>
+  </div>
+</section>
+<section class="sec" style="background:#fff">
+  <div class="cgrid rev">
+    <div><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=560&q=35&fm=webp&fit=crop" alt="Virtual CFO advisory meeting"></div>
+    <div><div class="sec-eye">Virtual CFO</div><h2 class="sec-title">Financial Advice Beyond Filing</h2><p class="sec-sub">For founders and finance heads who need sharper decisions, Stackly turns raw accounting data into cash-flow forecasts, dashboards, and board-ready insights.</p><ul class="flist"><li>Monthly management information system reports</li><li>Budget vs actual analysis with variance notes</li><li>Cash runway, receivables, payables, and margin dashboards</li><li>Loan readiness, investor diligence, and valuation support</li><li>Quarterly strategy review with senior finance experts</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Meet CFO Team</button></div></div>
+  </div>
+</section>
+<section class="sec" style="background:var(--cream)">
+  <div class="why-grid">
+    <div>
+      <div class="sec-eye">Delivery Promise</div>
+      <h2 class="sec-title">What You Receive Every Month</h2>
+      <p class="sec-sub">Our accounting service is structured so you know exactly what is completed, what needs approval, and what is due next.</p>
+    </div>
+    <div class="why-list">
+      <div class="witem"><div class="wnum">01</div><div><h5>Reconciled accounts</h5><p>Bank, wallet, loan, customer, vendor, GST, and TDS ledgers checked against source documents.</p></div></div>
+      <div class="witem"><div class="wnum">02</div><div><h5>Compliance status</h5><p>A simple tracker shows filings completed, challans paid, notices pending, and upcoming deadlines.</p></div></div>
+      <div class="witem"><div class="wnum">03</div><div><h5>Decision reports</h5><p>Monthly P&L, balance sheet, cash flow, receivable aging, payable aging, and tax liability reports.</p></div></div>
+      <div class="witem"><div class="wnum">04</div><div><h5>Expert review</h5><p>A CA reviews your books for unusual entries, missed credits, deduction risks, and audit gaps.</p></div></div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>Phone: 1800 1080 (Toll Free)</span>
+        <span>Email: support@stackly.com</span>
+        <span>Address: Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+
+      <div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>
+
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Products</h6>
+      <ul>
+        <li><a href="404.html">Savings Account</a></li>
+        <li><a href="404.html">Credit Cards</a></li>
+        <li><a href="404.html">Loans</a></li>
+        <li><a href="404.html">Fixed Deposits</a></li>
+        <li><a href="404.html">Investments</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Accounting</h6>
+      <ul>
+        <li><a href="404.html">ITR Filing</a></li>
+        <li><a href="404.html">GST Returns</a></li>
+        <li><a href="404.html">Bookkeeping</a></li>
+        <li><a href="404.html">Audit Support</a></li>
+        <li><a href="404.html">Payroll</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+</div>
+
+
+
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

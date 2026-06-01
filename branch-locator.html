@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Branch Locator | Stackly Finance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+<nav class="navbar">
+  <div class="logo" onclick="go('home')"><div class="logo-badge">S</div><div class="logo-name">Stackly<em>.</em></div></div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas"><button class="btn-ghost" onclick="go('login')">Login</button><button class="btn-cta" onclick="go('signup')">Open Account</button></div>
+</nav>
+<section class="page-hero"><div class="ph"><div class="bc"><a href="index.html">Home</a> > <a href="contact.html">Contact</a> > Branch Locator</div><h1>Find Your Nearest Stackly Branch</h1><p>Search our branch network, get branch details, and see opening hours for your nearest center.</p></div></section>
+<section class="sec" style="background:#fff;padding-top:40px;padding-bottom:40px;">
+  <div class="g3">
+    <div class="tcard"><h4>Branch Locator</h4><p>Use the information below to pick the best branch near you.</p><div class="ci-item"><div class="ci-ico">Office</div><div><strong>Stackly BKC Branch</strong><p>BKC, Mumbai 400051<br>Mon-Sat 9:30am-6pm</p></div></div><div class="ci-item"><div class="ci-ico">Office</div><div><strong>Stackly Andheri Branch</strong><p>Andheri East, Mumbai<br>Mon-Sat 9:30am-6pm</p></div></div><div class="ci-item"><div class="ci-ico">Office</div><div><strong>Stackly Koramangala</strong><p>Bengaluru 560095<br>Mon-Sat 9:30am-6pm</p></div></div></div>
+    <div style="max-width:560px"><img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&q=68&fm=webp&fit=crop" alt="Map" style="width:100%;border-radius:14px;display:block;height:100%;object-fit:cover"></div>
+  </div>
+  <div style="margin-top:30px;display:flex;justify-content:center"><button class="btn-cta" onclick="go('contact')">Contact Support</button></div>
+</section>
+<footer style="background:#060e1a;color:rgba(255,255,255,.5);padding:28px 52px"><div style="display:flex;justify-content:space-between;align-items:center;font-size:.75rem"><span>&copy; 2024 Stackly Finance & Accounting</span><a href="index.html" style="color:rgba(255,255,255,.4);cursor:pointer">Home</a></div></footer>
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

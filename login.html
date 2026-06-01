@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Stackly Finance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- 
+     PAGE: LOGIN
+ -->
+<div id="pg-login" class="page">
+<!----<div class="ann-bar"><strong>Important:</strong> Calls from Stackly Finance beginning with <strong>1800-STACK</strong> are official.</div>------>
+<nav class="navbar">
+  <div class="logo" onclick="go('home')">
+    <div class="logo-badge">S</div>
+    <div class="logo-name">Stackly<em>.</em></div>
+  </div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas">
+    <button class="btn-ghost" onclick="go('login')">Login</button>
+    <button class="btn-cta" onclick="go('signup')">Open Account</button>
+  </div>
+</nav>
+<div class="auth-wrap">
+  <div class="auth-card">
+    <div class="auth-logo">
+      <div class="logo" onclick="go('home')" style="justify-content:center">
+        <div class="logo-badge">S</div>
+        <div class="logo-name">Stackly<em>.</em></div>
+      </div>
+    </div>
+    <h2>Welcome Back</h2>
+    <p>Sign in as a customer or admin to open the correct dashboard.</p>
+    <form id="lform" onsubmit="submitLogin(event)">
+      <div class="fg2"><label>Customer ID / Admin ID / Mobile Number *</label><input type="text" name="customerId" placeholder="Enter your ID or mobile number" required></div>
+      <div class="fg2"><label>Password *</label><input type="password" placeholder="Enter your password" required></div>
+      <div class="fg2"><label>Role *</label>
+        <select name="role" required>
+          <option value="">Select role</option>
+          <option value="customer">Customer</option>
+          <!--<option value="manager">Branch Manager</option>-->
+          <!--<option value="advisor">Financial Advisor</option>-->
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+      <a class="forgot" href="404.html">Forgot Password?</a>
+      <button type="submit" class="fsub">Login to Dashboard -></button>
+    </form>
+    <div class="asw">Don't have an account? <a href="signup.html">Open one free -></a></div>
+    <div class="dvt">or continue with</div>
+    <button class="altbtn" onclick="window.location.href='404.html'">B Login with Net Banking</button>
+    <button class="altbtn" onclick="window.location.href='404.html'"> Login with OTP</button>
+  </div>
+</div>
+</div>
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>Phone: 1800 1080 (Toll Free)</span>
+        <span>Email: support@stackly.com</span>
+        <span>Address: Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Products</h6>
+      <ul>
+        <li><a href="404.html">Savings Account</a></li>
+        <li><a href="404.html">Credit Cards</a></li>
+        <li><a href="404.html">Loans</a></li>
+        <li><a href="404.html">Fixed Deposits</a></li>
+        <li><a href="404.html">Investments</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Accounting</h6>
+      <ul>
+        <li><a href="404.html">ITR Filing</a></li>
+        <li><a href="404.html">GST Returns</a></li>
+        <li><a href="404.html">Bookkeeping</a></li>
+        <li><a href="404.html">Audit Support</a></li>
+        <li><a href="404.html">Payroll</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

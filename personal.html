@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<title>Personal Banking | Stackly</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- 
+     PAGE: PERSONAL
+ -->
+<div id="pg-personal" class="page">
+<!--<div class="ann-bar"><strong>Important:</strong> Calls from Stackly Finance beginning with <strong>1800-STACK</strong> are official.</div>-->
+<nav class="navbar">
+  <div class="logo" onclick="go('home')">
+    <div class="logo-badge">S</div>
+    <div class="logo-name">Stackly<em>.</em></div>
+  </div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas">
+    <button class="btn-ghost" onclick="go('login')">Login</button>
+    <button class="btn-cta" onclick="go('signup')">Open Account</button>
+  </div>
+</nav>
+<div class="page-hero"><div class="ph"><div class="bc"><a href="index.html">Home</a> > Personal Banking</div><h1>Personal <i>Banking</i></h1><p>Everything you need - savings, cards, loans, deposits, and investments in one seamless experience.</p></div></div>
+<section class="sec" style="background:#fff"><div class="cgrid"><div><img class="img-doc" src="https://images.unsplash.com/photo-1579621970795-87facc2f976d?w=560&q=35&fm=webp&fit=crop" alt="Savings Account"></div><div><div class="sec-eye">Savings Account</div><h2 class="sec-title">Zero Balance Savings Account</h2><p class="sec-sub">Open in minutes with no minimum balance, 4.5% p.a. interest, and instant virtual debit card.</p><ul class="flist"><li>4.5% interest per annum, compounded quarterly</li><li>Zero balance - no penalty ever</li><li>Free unlimited NEFT, IMPS, UPI transfers</li><li>Virtual + physical debit card included</li><li>Access to 1000+ ATMs nationwide</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Open Account</button><button class="btn-ghost" onclick="go('404')" style="padding:10px 22px">Know More</button></div></div></div></section>
+<section class="sec" style="background:var(--cream)"><div class="cgrid rev"><div><img class="img-doc" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=560&q=35&fm=webp&fit=crop" alt="Credit Cards"></div><div><div class="sec-eye">Credit Cards</div><h2 class="sec-title">Cards That Reward Every Spend</h2><p class="sec-sub">Pick the card that matches your lifestyle - cashback, travel, dining, or premium black card.</p><ul class="flist"><li>5% cashback on dining and entertainment</li><li>Free airport lounge access (Miles Card)</li><li>0% forex markup on international spends</li><li>Up to Rs. 10L credit limit on Black Card</li><li>Exclusive merchant discounts & offers</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Apply for Card</button></div></div></div></section>
+<section class="sec" style="background:#fff"><div class="cgrid"><div><img class="img-doc" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=560&q=35&fm=webp&fit=crop" alt="Loans"></div><div><div class="sec-eye">Loans</div><h2 class="sec-title">Loans for Every Life Goal</h2><p class="sec-sub">Personal, home, auto, and education loans with instant approval and competitive rates up to 30-year tenure.</p><ul class="flist"><li>Personal Loan: Rs. 50,000-Rs. 50 Lakhs at 10.5% p.a.</li><li>Home Loan: Up to Rs. 5 Crore at 8.6% p.a.</li><li>Auto Loan: Up to 90% on-road funding</li><li>Education Loan with moratorium period</li><li>Instant approval - decision in 10 minutes</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Apply for Loan</button><button class="btn-ghost" onclick="go('404')" style="padding:10px 22px">EMI Calculator</button></div></div></div></section>
+<section class="sec" style="background:var(--cream)"><div class="cgrid rev"><div><img class="img-doc" src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=560&q=35&fm=webp&fit=crop" alt="Fixed Deposit"></div><div><div class="sec-eye">Fixed Deposits</div><h2 class="sec-title">Earn Up to 9.0% on FDs</h2><p class="sec-sub">Guaranteed returns, flexible tenures from 7 days to 10 years, and special rates for senior citizens.</p><ul class="flist"><li>Up to 8.5% p.a. for regular customers</li><li>Up to 9.0% p.a. for senior citizens (60+)</li><li>Tenures from 7 days to 10 years</li><li>Auto-renewal option available</li><li>Loan against FD up to 90% of deposit value</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Open FD Now</button></div></div></div></section>
+<section class="sec" style="background:var(--cream)">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">More Personal Benefits</div>
+    <h2 class="sec-title">Smarter Everyday Banking</h2>
+    <p class="sec-sub">Access powerful tools, rewards, and support designed to simplify your banking, savings, and payments.</p>
+  </div>
+  <div class="g3">
+    <div class="scard"><div class="scard-img"><img class="img-doc" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=360&q=35&fm=webp&fit=crop" alt="Budget planning"></div><div class="scard-body"><h4>Budget Planning</h4><p>Set up spending goals, track expenses, and stay on top of your monthly cash flow.</p></div></div>
+    <div class="scard"><div class="scard-img"><img class="img-doc" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=360&q=35&fm=webp&fit=crop" alt="Rewards"></div><div class="scard-body"><h4>Reward Programs</h4><p>Earn cashback, travel perks, and lifestyle offers with every transaction.</p></div></div>
+    <div class="scard"><div class="scard-img"><img class="img-face" src="https://images.unsplash.com/photo-1560472355-536de3962603?w=360&q=35&fm=webp&fit=crop&crop=faces" alt="Customer support"></div><div class="scard-body"><h4>Priority Support</h4><p>Get fast help from our personal banking team for cards, loans, and account services.</p></div></div>
+  </div>
+</section>
+<section class="sec" style="background:#fff">
+  <div class="cgrid">
+    <div><img class="img-face" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=560&q=35&fm=webp&fit=crop&crop=faces" alt="Personal finance advisory"></div>
+    <div><div class="sec-eye">Wealth Planning</div><h2 class="sec-title">Plan Savings, Insurance, and Investments Together</h2><p class="sec-sub">Build a clear plan for monthly savings, short-term goals, insurance cover, tax deductions, and long-term investments with Stackly advisors.</p><ul class="flist"><li>Goal planning for home, education, travel, and retirement</li><li>Emergency fund and insurance cover review</li><li>SIP, FD, recurring deposit, and tax-saving options</li><li>Portfolio checkups with risk profile mapping</li><li>Quarterly reminders to rebalance and stay on track</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Start Planning</button><button class="btn-ghost" onclick="go('404')" style="padding:10px 22px">Talk to Advisor</button></div></div>
+  </div>
+</section>
+<section class="sec" style="background:var(--cream)">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">Personal Toolkit</div>
+    <h2 class="sec-title">Everything for Daily Money Management</h2>
+    <p class="sec-sub">Use simple banking tools that keep spending, bills, cards, savings, and security under control.</p>
+  </div>
+  <div class="g4">
+    <div class="scard"><div class="scard-img"><img class="img-doc" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=360&q=35&fm=webp&fit=crop" alt="Mobile banking dashboard"></div><div class="scard-body"><h4>Mobile Banking</h4><p>Transfer funds, pay bills, freeze cards, open deposits, and download statements from one app.</p><a class="slink" href="404.html">View App -></a></div></div>
+    <div class="scard"><div class="scard-img"><img class="img-doc" src="https://images.unsplash.com/photo-1579621970795-87facc2f976d?w=360&q=35&fm=webp&fit=crop" alt="Savings goals"></div><div class="scard-body"><h4>Goal Pockets</h4><p>Create separate pockets for rent, travel, school fees, bills, and emergency savings.</p><a class="slink" href="404.html">Create Goal -></a></div></div>
+    <div class="scard"><div class="scard-img"><img class="img-doc" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=360&q=35&fm=webp&fit=crop" alt="Card controls"></div><div class="scard-body"><h4>Card Controls</h4><p>Set spend limits, switch international usage on or off, and get instant fraud alerts.</p><a class="slink" href="404.html">Manage Card -></a></div></div>
+    <div class="scard"><div class="scard-img"><img class="img-doc" src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=360&q=35&fm=webp&fit=crop" alt="Tax saving documents"></div><div class="scard-body"><h4>Tax Organizer</h4><p>Store Form 16, rent receipts, insurance proofs, donations, and investment documents securely.</p><a class="slink" href="404.html">Organize Tax -></a></div></div>
+  </div>
+</section>
+<section class="sec" style="background:#fff">
+  <div class="why-grid">
+    <div>
+      <div class="sec-eye">How It Works</div>
+      <h2 class="sec-title">A Simple Personal Banking Journey</h2>
+      <p class="sec-sub">Open your account, set up payments, build savings habits, and keep your money protected with guided support.</p>
+    </div>
+    <div class="why-list">
+      <div class="witem"><div class="wnum">01</div><div><h5>Open digitally</h5><p>Complete KYC, create login credentials, and receive your virtual debit card in minutes.</p></div></div>
+      <div class="witem"><div class="wnum">02</div><div><h5>Set payments</h5><p>Connect UPI, bill pay, auto-debits, subscriptions, rent, school fees, and EMI reminders.</p></div></div>
+      <div class="witem"><div class="wnum">03</div><div><h5>Track goals</h5><p>Use budgets, spending categories, deposits, and alerts to stay aligned with your monthly plan.</p></div></div>
+      <div class="witem"><div class="wnum">04</div><div><h5>Review quarterly</h5><p>Check credit score, taxes, savings rate, insurance cover, and investment progress with clear reports.</p></div></div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>Phone: 1800 1080 (Toll Free)</span>
+        <span>Email: support@stackly.com</span>
+        <span>Address: Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Products</h6>
+      <ul>
+        <li><a href="404.html">Savings Account</a></li>
+        <li><a href="404.html">Credit Cards</a></li>
+        <li><a href="404.html">Loans</a></li>
+        <li><a href="404.html">Fixed Deposits</a></li>
+        <li><a href="404.html">Investments</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Accounting</h6>
+      <ul>
+        <li><a href="404.html">ITR Filing</a></li>
+        <li><a href="404.html">GST Returns</a></li>
+        <li><a href="404.html">Bookkeeping</a></li>
+        <li><a href="404.html">Audit Support</a></li>
+        <li><a href="404.html">Payroll</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+</div>
+
+
+
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

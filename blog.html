@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog | Stackly Finance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- 
+     PAGE: BLOG
+ -->
+<div id="pg-blog" class="page">
+<!---<div class="ann-bar"><strong>Important:</strong> Calls from Stackly Finance beginning with <strong>1800-STACK</strong> are official.</div>--->
+<nav class="navbar">
+  <div class="logo" onclick="go('home')">
+    <div class="logo-badge">S</div>
+    <div class="logo-name">Stackly<em>.</em></div>
+  </div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas">
+    <button class="btn-ghost" onclick="go('login')">Login</button>
+    <button class="btn-cta" onclick="go('signup')">Open Account</button>
+  </div>
+</nav>
+<div class="page-hero"><div class="ph"><div class="bc"><a href="index.html">Home</a> > Blog</div><h1>Financial <i>Insights</i></h1><p>Expert tips, compliance guides, and investment strategies - written by our team of CAs and financial advisors.</p></div></div>
+<section class="sec" style="background:var(--cream)">
+  <!-- Featured -->
+  <div style="background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--gray-light);display:grid;grid-template-columns:1.2fr 1fr;margin-bottom:44px">
+    <img src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?w=560&q=35&fm=webp&fit=crop" alt="Featured" style="width:100%;height:280px;object-fit:cover;display:block">
+    <div style="padding:32px;display:flex;flex-direction:column;justify-content:center;gap:10px">
+      <span class="btag">Tax Planning</span>
+      <h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--navy);line-height:1.28">10 Smart Tax Saving Strategies for FY 2025-26</h2>
+      <p style="color:var(--gray);font-size:.82rem;line-height:1.66">From Section 80C deductions to NPS contributions, ELSS investments, and HRA claims - our CA experts break down every legal method to reduce your tax burden. Save up to Rs. 2.5 lakh in taxes annually.</p>
+      <div class="bmeta"><span>May 12, 2025 - 5 min read - CA Meera Joshi</span></div>
+      <a class="bsm-gold" style="width:fit-content;margin-top:6px;display:inline-block;text-decoration:none;text-align:center" href="404.html">Read Article -></a>
+    </div>
+  </div>
+  <div class="bwrap">
+    <div class="blist">
+      <div class="sec-eye">Latest Articles</div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=360&q=35&fm=webp&fit=crop" alt="GST">
+        <div class="babody"><span class="btag">GST</span><h3>New GST Changes in 2025: What Every Business Must Know</h3><p>A guide to the latest amendments, e-invoicing thresholds, QRMP scheme updates, and compliance deadlines.</p><div class="bmeta"><span>Apr 28, 2025 - 7 min - CA Arjun Nair</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=360&q=35&fm=webp&fit=crop" alt="SIP">
+        <div class="babody"><span class="btag">Investment</span><h3>SIP vs Lump Sum: Which Strategy Wins in a Volatile Market?</h3><p>Comparing systematic investment plans against one-time investments with real data from Indian mutual funds.</p><div class="bmeta"><span>Apr 10, 2025 - 6 min - Vikram Anand, CFP</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=360&q=35&fm=webp&fit=crop" alt="Home Loan">
+        <div class="babody"><span class="btag">Loans</span><h3>5 Things to Check Before Taking a Home Loan in 2025</h3><p>Understanding floating vs fixed rates, prepayment penalties, MCLR vs RLLR-linked loans, and true cost of borrowing.</p><div class="bmeta"><span>Mar 22, 2025 - 8 min - CA Priya Nair</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=360&q=35&fm=webp&fit=crop" alt="Security">
+        <div class="babody"><span class="btag">Security</span><h3>How to Keep Your Digital Banking Account Safe from Fraud</h3><p>With UPI fraud cases tripling in 2024, here's what you must do right now to secure your banking credentials.</p><div class="bmeta"><span>Mar 5, 2025 - 4 min - Stackly Security Team</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=360&q=35&fm=webp&fit=crop" alt="Cash flow review">
+        <div class="babody"><span class="btag">Business</span><h3>How to Build a 13-Week Cash Flow Forecast for Your Business</h3><p>A practical guide to mapping collections, vendor dues, GST payments, payroll, loan EMIs, and seasonal gaps before they hurt operations.</p><div class="bmeta"><span>Feb 20, 2025 - 9 min - Neha Rao, CFO Advisor</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=360&q=35&fm=webp&fit=crop" alt="Tax files">
+        <div class="babody"><span class="btag">Tax Planning</span><h3>Old vs New Tax Regime: A Checklist Before You Choose</h3><p>Compare deductions, HRA, home loan interest, NPS, insurance, and investment proofs so your regime selection fits your real numbers.</p><div class="bmeta"><span>Feb 8, 2025 - 6 min - CA Meera Joshi</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=360&q=35&fm=webp&fit=crop" alt="Payment terminal">
+        <div class="babody"><span class="btag">Banking</span><h3>UPI, Cards, and Payment Links: Which Collection Mode Should You Use?</h3><p>Understand settlement speed, charges, reconciliation effort, refund handling, and customer convenience across popular payment methods.</p><div class="bmeta"><span>Jan 24, 2025 - 5 min - Stackly Payments Team</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=360&q=35&fm=webp&fit=crop" alt="Payroll planning">
+        <div class="babody"><span class="btag">Payroll</span><h3>Payroll Month-End Checklist for Small Businesses</h3><p>Close salaries accurately with attendance inputs, reimbursements, TDS declarations, PF/ESIC checks, and approval trails.</p><div class="bmeta"><span>Jan 10, 2025 - 7 min - CA Arjun Nair</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+    </div>
+    <div class="bsidebar">
+      <div class="bscard"><h4>Browse by Category</h4><a class="bstag" href="404.html">Tax Planning</a><a class="bstag" href="404.html">GST</a><a class="bstag" href="404.html">Investment</a><a class="bstag" href="404.html">Loans</a><a class="bstag" href="404.html">Banking</a><a class="bstag" href="404.html">Security</a><a class="bstag" href="404.html">Payroll</a></div>
+      <div class="bscard"><h4>Popular This Month</h4>
+        <div class="bspost"><img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?w=96&q=35&fm=webp&fit=crop" alt=""><div><h6>10 Smart Tax Saving Strategies</h6><span>May 12, 2025</span></div></div>
+        <div class="bspost"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=96&q=35&fm=webp&fit=crop" alt=""><div><h6>New GST Changes in 2025</h6><span>Apr 28, 2025</span></div></div>
+        <div class="bspost"><img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=96&q=35&fm=webp&fit=crop" alt=""><div><h6>SIP vs Lump Sum Strategy</h6><span>Apr 10, 2025</span></div></div>
+      </div>
+      <div class="nbox">
+        <h4>Weekly Finance Tips</h4>
+        <p>Expert insights delivered every Monday morning.</p>
+        <input type="email" id="nlEmail" placeholder="your@email.com">
+        <button onclick="if(document.getElementById('nlEmail').value.includes('@')){window.location.href='404.html'}else{toast('Please enter a valid email address.')}">Subscribe Free -></button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec" style="background:#fff">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">Trending Topics</div>
+    <h2 class="sec-title">Popular Reads This Week</h2>
+    <p class="sec-sub">Browse the most-read finance and compliance insights from our expert team.</p>
+  </div>
+  <div class="g3">
+    <div class="scard"><div class="scard-img"><img class="img-doc" src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=360&q=35&fm=webp&fit=crop" alt="Tax planning"></div><div class="scard-body"><h4>Tax-Saving Checklist</h4><p>Steps every taxpayer should follow before filing to maximize refunds and minimize penalties.</p></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=360&q=35&fm=webp&fit=crop" alt="Investment guide"></div><div class="scard-body"><h4>Investment Essentials</h4><p>Learn how to build a diversified portfolio even with small monthly contributions.</p></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1517832207067-4db24a2ae47c?w=360&q=35&fm=webp&fit=crop" alt="Banking safety"></div><div class="scard-body"><h4>Safe Banking Habits</h4><p>Practical security checks to keep your digital accounts protected every day.</p></div></div>
+  </div>
+</section>
+<section class="sec" style="background:var(--cream)">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">Editor's Guides</div>
+    <h2 class="sec-title">Deep Dives for Better Decisions</h2>
+    <p class="sec-sub">Longer reads that connect banking, tax, compliance, and planning into practical next steps.</p>
+  </div>
+  <div class="g4">
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=360&q=35&fm=webp&fit=crop" alt="Accounting checklist"></div><div class="scard-body"><h4>Audit-Ready Books</h4><p>How to keep invoices, ledgers, GST records, fixed assets, and confirmations ready throughout the year.</p><a class="slink" href="404.html">Read More -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=360&q=35&fm=webp&fit=crop" alt="Finance meeting"></div><div class="scard-body"><h4>Founder Finance Review</h4><p>The monthly numbers every founder should review before hiring, borrowing, expanding, or raising funds.</p><a class="slink" href="404.html">Read More -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?w=360&q=35&fm=webp&fit=crop" alt="Financial dashboard"></div><div class="scard-body"><h4>Budget Reset Plan</h4><p>A step-by-step method for trimming waste, tracking goals, and aligning monthly spending with priorities.</p><a class="slink" href="404.html">Read More -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=360&q=35&fm=webp&fit=crop" alt="Secure online payment"></div><div class="scard-body"><h4>Fraud Response</h4><p>What to do in the first hour after suspicious banking activity, failed UPI requests, or card misuse.</p><a class="slink" href="404.html">Read More -></a></div></div>
+  </div>
+</section>
+<section class="sec" style="background:#fff">
+  <div class="cgrid">
+    <div><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=560&q=35&fm=webp&fit=crop" alt="Finance learning session"></div>
+    <div><div class="sec-eye">Learning Series</div><h2 class="sec-title">Finance Basics, Explained Clearly</h2><p class="sec-sub">Our learning series breaks down everyday money questions into simple examples, downloadable checklists, and short action points.</p><ul class="flist"><li>How credit scores are calculated and improved</li><li>How EMI, tenure, rate, and prepayment affect loans</li><li>How mutual fund SIPs compound over long periods</li><li>How GST input credit flows through a business</li><li>How to read a P&L, balance sheet, and cash-flow report</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Browse Series</button><button class="btn-ghost" onclick="go('404')" style="padding:10px 22px">View Resources</button></div></div>
+  </div>
+</section>
+<section class="sec" style="background:var(--cream)">
+  <div class="why-grid">
+    <div>
+      <div class="sec-eye">Reader Path</div>
+      <h2 class="sec-title">Find Advice by Your Goal</h2>
+      <p class="sec-sub">Whether you are saving, borrowing, filing, investing, or running a business, the blog is organized around practical decisions.</p>
+    </div>
+    <div class="why-list">
+      <div class="witem"><div class="wnum">01</div><div><h5>Save and budget</h5><p>Build emergency funds, manage expenses, compare accounts, and keep household money organized.</p></div></div>
+      <div class="witem"><div class="wnum">02</div><div><h5>Borrow carefully</h5><p>Compare EMIs, fees, prepayment rules, credit score impact, and documents before taking a loan.</p></div></div>
+      <div class="witem"><div class="wnum">03</div><div><h5>File and comply</h5><p>Prepare tax, GST, payroll, and audit documents early with checklists written by finance specialists.</p></div></div>
+      <div class="witem"><div class="wnum">04</div><div><h5>Grow a business</h5><p>Use cash-flow, payments, working capital, and accounting guides to make operations easier to control.</p></div></div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>Phone: 1800 1080 (Toll Free)</span>
+        <span>Email: support@stackly.com</span>
+        <span>Address: Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <!--<div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>-->
+    </div>
+    <div class="fc">
+      <h6>Products</h6>
+      <ul>
+        <li><a href="personal.html">Savings Account</a></li>
+        <li><a href="personal.html">Credit Cards</a></li>
+        <li><a href="personal.html">Loans</a></li>
+        <li><a href="personal.html">Fixed Deposits</a></li>
+        <li><a href="404.html">Investments</a></li>
+      </ul>
+      <!--<div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>-->
+    </div>
+    <div class="fc">
+      <h6>Accounting</h6>
+      <ul>
+        <li><a href="accounting.html">ITR Filing</a></li>
+        <li><a href="accounting.html">GST Returns</a></li>
+        <li><a href="accounting.html">Bookkeeping</a></li>
+        <li><a href="accounting.html">Audit Support</a></li>
+        <li><a href="accounting.html">Payroll</a></li>
+      </ul>
+      <!--<div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>-->
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+</div>
+
+
+
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Business Banking | Stackly</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- 
+     PAGE: BUSINESS
+ -->
+<div id="pg-business" class="page">
+<!--<div class="ann-bar"><strong>Important:</strong> Calls from Stackly Finance beginning with <strong>1800-STACK</strong> are official.</div>-->
+<nav class="navbar">
+  <div class="logo" onclick="go('home')">
+    <div class="logo-badge">S</div>
+    <div class="logo-name">Stackly<em>.</em></div>
+  </div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas">
+    <button class="btn-ghost" onclick="go('login')">Login</button>
+    <button class="btn-cta" onclick="go('signup')">Open Account</button>
+  </div>
+</nav>
+<div class="page-hero"><div class="ph"><div class="bc"><a href="index.html">Home</a> > Business</div><h1>Business <i>Banking</i></h1><p>Current accounts, trade finance, business loans, payroll, and GST - everything your business needs to grow.</p></div></div>
+<section class="sec" style="background:#fff"><div class="cgrid"><div><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=560&q=35&fm=webp&fit=crop" alt="Business Banking"></div><div><div class="sec-eye">Current Account</div><h2 class="sec-title">Current Account for Growing Businesses</h2><p class="sec-sub">Feature-rich current accounts with bulk payment APIs, trade finance, and dedicated relationship managers.</p><ul class="flist"><li>Unlimited free NEFT/RTGS/IMPS transactions</li><li>Bulk payment & salary disbursement API</li><li>Cash deposit up to Rs. 10L/month free</li><li>Dedicated relationship manager</li><li>Business credit card with Rs. 10L limit</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Open Current Account</button></div></div></div></section>
+<section class="sec" style="background:var(--cream)"><div class="cgrid rev"><div><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=560&q=35&fm=webp&fit=crop" alt="Payroll"></div><div><div class="sec-eye">Payroll</div><h2 class="sec-title">Automated Payroll Management</h2><p class="sec-sub">End-to-end payroll processing - salary calculation, TDS deduction, PF/ESIC compliance, and payslip generation.</p><ul class="flist"><li>Automated salary calculation & disbursement</li><li>TDS deduction & Form 16 generation</li><li>PF, ESIC & PT compliance</li><li>Employee self-service portal</li><li>Payslip generation & email delivery</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Start Payroll</button></div></div></div></section>
+<section class="sec" style="background:var(--cream)">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">Business Growth</div>
+    <h2 class="sec-title">Support for Every Business Stage</h2>
+    <p class="sec-sub">From startup capital to corporate financing, Stackly helps you grow with tailored services and expert guidance.</p>
+  </div>
+  <div class="g3">
+    <div class="scard"><div class="scard-img"><img class="img-face" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=360&q=35&fm=webp&fit=crop&crop=faces" alt="Trade finance"></div><div class="scard-body"><h4>Trade Finance</h4><p>Access working capital, export support, and buyer credit for smoother trade operations.</p></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=360&q=35&fm=webp&fit=crop" alt="Business advisory"></div><div class="scard-body"><h4>Business Advisory</h4><p>Expert advice on cash flow, GST compliance, and business expansion planning.</p></div></div>
+    <div class="scard"><div class="scard-img"><img class="img-doc" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=360&q=35&fm=webp&fit=crop" alt="Business credit"></div><div class="scard-body"><h4>Working Capital</h4><p>Flexible credit lines to manage inventory, payroll, and seasonal growth without stress.</p></div></div>
+  </div>
+</section>
+<section class="sec" style="background:#fff">
+  <div class="cgrid">
+    <div><img class="img-face" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=560&q=35&fm=webp&fit=crop&crop=faces" alt="Business finance planning"></div>
+    <div><div class="sec-eye">Treasury Desk</div><h2 class="sec-title">Smarter Cash Flow for Daily Operations</h2><p class="sec-sub">Keep idle money productive and upcoming payments visible with sweep accounts, collection dashboards, and scheduled vendor transfers.</p><ul class="flist"><li>Auto-sweep surplus balance into short-term deposits</li><li>Daily cash position summary for owners and finance teams</li><li>Vendor, rent, GST, and salary payment scheduling</li><li>Collection links, QR codes, and POS settlement reports</li><li>Alerts for low balances, failed payments, and overdue invoices</li></ul><div class="arow"><button class="hbtn-gold" onclick="go('404')" style="font-size:.86rem;padding:11px 22px">Explore Treasury</button><button class="btn-ghost" onclick="go('404')" style="padding:10px 22px">Book Demo</button></div></div>
+  </div>
+</section>
+<section class="sec" style="background:var(--cream)">
+  <div class="sec-hd ctr">
+    <div class="sec-eye">Business Solutions</div>
+    <h2 class="sec-title">Tools Built Around Real Workflows</h2>
+    <p class="sec-sub">Banking, payments, payroll, compliance, and credit stay connected so your team can spend less time reconciling and more time growing.</p>
+  </div>
+  <div class="g4">
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=360&q=35&fm=webp&fit=crop" alt="Invoice finance"></div><div class="scard-body"><h4>Invoice Finance</h4><p>Convert approved invoices into working capital with transparent fees and simple repayment tracking.</p><a class="slink" href="404.html">Check Eligibility -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=360&q=35&fm=webp&fit=crop" alt="Digital payment terminal"></div><div class="scard-body"><h4>Merchant Payments</h4><p>Accept UPI, cards, net banking, and payment links with next-day settlements into your account.</p><a class="slink" href="404.html">View Rates -></a></div></div>
+    <div class="scard"><div class="scard-img"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=360&q=35&fm=webp&fit=crop" alt="Team reviewing reports"></div><div class="scard-body"><h4>Finance Reports</h4><p>Monthly MIS packs show sales, cash burn, tax dues, aging receivables, and expense trends.</p><a class="slink" href="404.html">See Sample -></a></div></div>
+    <div class="scard"><div class="scard-img"><img class="img-face" src="https://images.unsplash.com/photo-1560472355-536de3962603?w=360&q=35&fm=webp&fit=crop&crop=faces" alt="Relationship manager"></div><div class="scard-body"><h4>RM Support</h4><p>Get a dedicated relationship manager for loan documents, limits, renewals, and service requests.</p><a class="slink" href="404.html">Request RM -></a></div></div>
+  </div>
+</section>
+<section class="sec" style="background:#fff">
+  <div class="why-grid">
+    <div>
+      <div class="sec-eye">Onboarding</div>
+      <h2 class="sec-title">Open, Connect, and Run in Days</h2>
+      <p class="sec-sub">Stackly helps your business move from paperwork to live banking with guided setup, compliance checks, and clean handover to your finance team.</p>
+      <div class="stats-g">
+        <div class="stat-c"><span class="n">48 hr</span><span class="l">Typical current account setup</span></div>
+        <div class="stat-c"><span class="n">24x7</span><span class="l">Digital payment access</span></div>
+        <div class="stat-c"><span class="n">500+</span><span class="l">Branch support locations</span></div>
+        <div class="stat-c"><span class="n">1</span><span class="l">Single view for banking and tax</span></div>
+      </div>
+    </div>
+    <div class="why-list">
+      <div class="witem"><div class="wnum">01</div><div><h5>Collect documents</h5><p>Upload PAN, GST, registration proof, board resolution, and authorized signatory details securely.</p></div></div>
+      <div class="witem"><div class="wnum">02</div><div><h5>Configure payments</h5><p>Set transaction limits, approval rules, payroll batches, and vendor payment templates.</p></div></div>
+      <div class="witem"><div class="wnum">03</div><div><h5>Connect accounting</h5><p>Sync bank feeds with Tally, Zoho Books, QuickBooks, or your internal ERP workflow.</p></div></div>
+      <div class="witem"><div class="wnum">04</div><div><h5>Review monthly</h5><p>Track cash flow, dues, limits, collections, and tax obligations with your Stackly relationship manager.</p></div></div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>Phone: 1800 1080 (Toll Free)</span>
+        <span>Email: support@stackly.com</span>
+        <span>Address: Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Products</h6>
+      <ul>
+        <li><a href="404.html">Savings Account</a></li>
+        <li><a href="404.html">Credit Cards</a></li>
+        <li><a href="404.html">Loans</a></li>
+        <li><a href="404.html">Fixed Deposits</a></li>
+        <li><a href="404.html">Investments</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Accounting</h6>
+      <ul>
+        <li><a href="404.html">ITR Filing</a></li>
+        <li><a href="404.html">GST Returns</a></li>
+        <li><a href="404.html">Bookkeeping</a></li>
+        <li><a href="404.html">Audit Support</a></li>
+        <li><a href="404.html">Payroll</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+</div>
+
+
+
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

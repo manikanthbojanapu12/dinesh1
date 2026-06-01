@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Article | Stackly Finance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+<nav class="navbar">
+  <div class="logo" onclick="go('home')"><div class="logo-badge">S</div><div class="logo-name">Stackly<em>.</em></div></div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas"><button class="btn-ghost" onclick="go('login')">Login</button><button class="btn-cta" onclick="go('signup')">Open Account</button></div>
+</nav>
+<section class="page-hero"><div class="ph"><div class="bc"><a href="index.html">Home</a> > <a href="blog.html">Blog</a> > Article</div><h1>How to Keep Your Digital Banking Account Safe</h1><p>Our expert guide to avoiding fraud, securing your credentials, and using digital banking with confidence.</p></div></section>
+<section class="sec" style="background:#fff;padding-top:40px;padding-bottom:40px;">
+  <div class="sec-hd ctr"><div class="sec-eye">Featured Article</div><h2 class="sec-title">A Complete Guide to Strong Digital Banking Security</h2></div>
+  <div style="max-width:960px;margin:0 auto;line-height:1.8;color:#323c4d;font-size:1rem;">
+    <p>The landscape of digital banking is changing fast. In this article, we cover the most important protection steps for every user.</p>
+    <h3>1. Use Strong, Unique Passwords</h3>
+    <p>Never reuse passwords across accounts. Use a password manager and enable biometrics or two-factor authentication wherever possible.</p>
+    <h3>2. Verify Every Transaction</h3>
+    <p>Always check UPI/VPA details before authorising payments. Confirm the recipient name and amount before approving any request.</p>
+    <h3>3. Secure Your Device</h3>
+    <p>Keep your phone OS up to date and avoid public Wi-Fi for banking. Use trusted banking apps, and never share OTPs or CVV codes.</p>
+    <h3>4. Watch for Phishing</h3>
+    <p>Stackly will never ask for your full password, OTP, or PIN over email or WhatsApp. If a message looks suspicious, contact support directly.</p>
+    <div style="margin-top:28px;text-align:center;"><button class="btn-cta" onclick="go('blog')">Back to Blog</button></div>
+  </div>
+</section>
+<footer style="background:#060e1a;color:rgba(255,255,255,.5);padding:28px 52px"><div style="display:flex;justify-content:space-between;align-items:center;font-size:.75rem"><span>&copy; 2024 Stackly Finance & Accounting</span><a href="index.html" style="color:rgba(255,255,255,.4);cursor:pointer">Home</a></div></footer>
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

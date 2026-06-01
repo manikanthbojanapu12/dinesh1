@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | Stackly Finance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section class="dash-userbar">
+  <div>
+    <span class="dash-kicker">Signed in as</span>
+    <strong id="dashUserName">Stackly Admin</strong>
+  </div>
+  <div class="dash-user-actions">
+    <!--<button class="btn-ghost" type="button" onclick="go('home')">Back Home</button>-->
+    <!--<button class="btn-ghost" type="button" onclick="showDashPanel('payments')">Payments</button>-->
+    <span class="role-pill" id="dashUserRole">Admin</span>
+    <button class="btn-ghost" onclick="logout()">Logout</button>
+  </div>
+</section>
+
+<section class="page-hero dash-hero">
+  <div class="ph">
+    <div class="bc"><a href="index.html">Home</a> / Admin</div>
+    <h1>Admin <i>Dashboard</i></h1>
+    <p>Review customers, approvals, revenue, service requests, and security activity from one control center.</p>
+  </div>
+</section>
+
+<main class="dash-shell" id="dashboardRoot">
+  <div class="dash-tabs" aria-label="Admin dashboard sections">
+    <button class="dash-tab active" type="button" data-panel="overview">Overview</button>
+    <button class="dash-tab" type="button" data-panel="customers">Customers</button>
+    <button class="dash-tab" type="button" data-panel="approvals">Approvals</button>
+    <button class="dash-tab" type="button" data-panel="payments">Payments</button>
+    <button class="dash-tab" type="button" data-panel="reports">Reports</button>
+    <button class="dash-tab" type="button" data-panel="settings">Settings</button>
+    <button class="dash-tab" type="button" onclick="go('home')">Back Home</button>
+  </div>
+
+  <section class="dash-panel active" id="panel-overview">
+    <div class="dash-metrics">
+      <article class="dash-card">
+        <span>Total Customers</span>
+        <strong>1.24L</strong>
+        <small>+2,410 this month</small>
+      </article>
+      <article class="dash-card">
+        <span>Open Requests</span>
+        <strong>318</strong>
+        <small>42 high priority</small>
+      </article>
+      <article class="dash-card">
+        <span>Monthly Revenue</span>
+        <strong>Rs. 86.7L</strong>
+        <small>+11.4% vs last month</small>
+      </article>
+      <article class="dash-card">
+        <span>Risk Alerts</span>
+        <strong>19</strong>
+        <small>7 need review today</small>
+      </article>
+    </div>
+
+    <div class="dash-grid">
+      <article class="dash-widget span-2">
+        <div class="dash-widget-head">
+          <div>
+            <span class="sec-eye">Operations</span>
+            <h2>New Accounts</h2>
+          </div>
+          <button class="bsm-out" type="button" data-toast="Admin report refreshed.">Refresh</button>
+        </div>
+        <div class="bar-chart" aria-label="New account graph">
+          <span style="--h:52%"><b>Jan</b></span>
+          <span style="--h:64%"><b>Feb</b></span>
+          <span style="--h:57%"><b>Mar</b></span>
+          <span style="--h:78%"><b>Apr</b></span>
+          <span style="--h:72%"><b>May</b></span>
+          <span style="--h:91%"><b>Jun</b></span>
+        </div>
+      </article>
+
+      <article class="dash-widget">
+        <span class="sec-eye">Admin Actions</span>
+        <div class="action-list">
+          <button type="button" data-toast="Customer search opened.">Search Customer</button>
+          <button type="button" data-toast="KYC queue opened.">Review KYC</button>
+          <button type="button" data-toast="Service ticket created.">Create Ticket</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="dash-panel" id="panel-customers">
+    <div class="dash-grid">
+      <article class="dash-widget span-2">
+        <div class="dash-widget-head">
+          <div>
+            <span class="sec-eye">Customers</span>
+            <h2>Recent Customer Activity</h2>
+          </div>
+          <button class="bsm-gold" type="button" data-toast="Customer export started.">Export</button>
+        </div>
+        <div class="dash-table">
+          <div><span>Priya Sharma - Savings</span><strong>Rs. 4.8L</strong><em>Active</em></div>
+          <div><span>Orion Traders - Current</span><strong>Rs. 18.2L</strong><em>Review</em></div>
+          <div><span>Rahul Verma - Loan</span><strong>Rs. 9.6L</strong><em>Pending</em></div>
+          <div><span>Apex Foods - Payroll</span><strong>84 Staff</strong><em>Active</em></div>
+        </div>
+      </article>
+
+      <article class="dash-widget">
+        <span class="sec-eye">Segments</span>
+        <h2>Customer Mix</h2>
+        <div class="donut-wrap">
+          <div class="donut-chart" aria-hidden="true"></div>
+          <div class="chart-legend">
+            <span><i class="l1"></i>Personal 58%</span>
+            <span><i class="l2"></i>Business 26%</span>
+            <span><i class="l3"></i>Accounting 11%</span>
+            <span><i class="l4"></i>Premium 5%</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="dash-panel" id="panel-approvals">
+    <div class="dash-grid">
+      <article class="dash-widget">
+        <span class="sec-eye">Queue</span>
+        <h2>Approval Health</h2>
+        <div class="score-ring">84</div>
+        <p class="dash-muted">Most requests are within SLA. KYC and business loan checks need attention today.</p>
+      </article>
+
+      <article class="dash-widget span-2">
+        <div class="dash-widget-head">
+          <div>
+            <span class="sec-eye">Pending Work</span>
+            <h2>Approvals Queue</h2>
+          </div>
+          <button class="bsm-gold" type="button" data-toast="Bulk approval review started.">Review All</button>
+        </div>
+        <div class="dash-table">
+          <div><span>KYC Verification</span><strong>126</strong><em>Open</em></div>
+          <div><span>Business Loan Checks</span><strong>38</strong><em>Urgent</em></div>
+          <div><span>Card Limit Requests</span><strong>91</strong><em>Open</em></div>
+          <div><span>GST Filing Tickets</span><strong>63</strong><em>Open</em></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="dash-panel" id="panel-payments">
+    <div class="dash-grid">
+      <article class="dash-widget">
+        <span class="sec-eye">Payments</span>
+        <h2>Payment Health</h2>
+        <div class="score-ring">96</div>
+        <p class="dash-muted">Most payment batches are clearing normally. Two vendor transfers need manual review.</p>
+      </article>
+
+      <article class="dash-widget span-2">
+        <div class="dash-widget-head">
+          <div>
+            <span class="sec-eye">Transactions</span>
+            <h2>Payment Queue</h2>
+          </div>
+          <button class="bsm-gold" type="button" data-toast="Payment queue refreshed.">Refresh Queue</button>
+        </div>
+        <div class="dash-table">
+          <div><span>Home Loan EMI Batch</span><strong>Rs. 18.4L</strong><em>Cleared</em></div>
+          <div><span>Vendor Payments</span><strong>Rs. 9.8L</strong><em>Review</em></div>
+          <div><span>Credit Card Settlements</span><strong>Rs. 12.6L</strong><em>Processing</em></div>
+          <div><span>UPI Bill Payments</span><strong>Rs. 2.0L</strong><em>Scheduled</em></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="dash-panel" id="panel-reports">
+    <div class="dash-grid">
+      <article class="dash-widget span-2">
+        <span class="sec-eye">Reports</span>
+        <h2>Admin Reports</h2>
+        <div class="action-list">
+          <button type="button" data-toast="Daily operations report generated.">Daily Operations Report</button>
+          <button type="button" data-toast="Revenue report generated.">Revenue Report</button>
+          <button type="button" data-toast="Risk alert report generated.">Risk Alert Report</button>
+          <button type="button" data-toast="Customer growth report generated.">Customer Growth Report</button>
+        </div>
+      </article>
+
+      <article class="dash-widget">
+        <span class="sec-eye">Security</span>
+        <h2>Login Monitoring</h2>
+        <p class="dash-muted">Last admin login was recorded locally for this demo. Enable alerts for suspicious access and failed login spikes.</p>
+        <button class="btn-ghost" type="button" data-toast="Security alert settings opened.">Manage Alerts</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="dash-panel" id="panel-settings">
+    <div class="dash-grid">
+      <article class="dash-widget span-2">
+        <span class="sec-eye">Settings</span>
+        <h2>Admin Profile</h2>
+        <form class="dash-settings" onsubmit="saveDashboardSettings(event)">
+          <div class="fg2"><label>Display Name</label><input id="dashDisplayName" type="text" placeholder="Stackly Admin"></div>
+          <div class="fg2"><label>Role</label>
+            <select id="dashSettingsRole">
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+          <label class="dash-check"><input id="dashAlerts" type="checkbox" checked> Enable admin alerts and approval reminders</label>
+          <button class="fsub" type="submit">Save Settings</button>
+        </form>
+      </article>
+
+      <article class="dash-widget">
+        <span class="sec-eye">Session</span>
+        <h2>Admin Access</h2>
+        <p class="dash-muted">Admin dashboard access is available only when the current login role is Admin.</p>
+        <button class="btn-ghost" type="button" onclick="logout()">Sign Out</button>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>1800 1080 (Toll Free)</span>
+        <span>support@stackly.com</span>
+        <span>Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Admin</h6>
+      <ul>
+        <li><a href="admin-dashboard.html">Dashboard</a></li>
+        <li><a href="404.html">Customer Review</a></li>
+        <li><a href="404.html">KYC Queue</a></li>
+        <li><a href="404.html">Reports</a></li>
+        <li><a href="404.html">Security</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Support</h6>
+      <ul>
+        <li><a href="404.html">Operations</a></li>
+        <li><a href="404.html">Approvals</a></li>
+        <li><a href="404.html">Audit Logs</a></li>
+        <li><a href="404.html">Service Tickets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>

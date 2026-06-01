@@ -1,0 +1,151 @@
+sign in
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Account | Stackly Finance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- 
+     PAGE: SIGNUP
+ -->
+<div id="pg-signup" class="page">
+<!---<div class="ann-bar"><strong>Important:</strong> Calls from Stackly Finance beginning with <strong>1800-STACK</strong> are official.</div>---->
+<nav class="navbar">
+  <div class="logo" onclick="go('home')">
+    <div class="logo-badge">S</div>
+    <div class="logo-name">Stackly<em>.</em></div>
+  </div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas">
+    <button class="btn-ghost" onclick="go('login')">Login</button>
+    <button class="btn-cta" onclick="go('signup')">Open Account</button>
+  </div>
+</nav>
+<div class="signup-wrap">
+  <div class="signup-grid">
+    <div style="padding-top:8px">
+      <div class="logo" onclick="go('home')" style="margin-bottom:20px"><div class="logo-badge">S</div><div class="logo-name">Stackly<em>.</em></div></div>
+      <h1 style="font-family:'Playfair Display',serif;font-size:1.85rem;color:var(--navy);margin-bottom:12px;line-height:1.2">Open Your Free Account in 5 Minutes</h1>
+      <p style="color:var(--gray);font-size:.88rem;line-height:1.72;margin-bottom:22px">Join over 1 lakh customers who trust Stackly for banking, investments, and tax needs.</p>
+      <ul class="flist">
+        <li>Zero balance savings with 4.5% interest</li>
+        <li>Instant virtual debit card on opening</li>
+        <li>Free unlimited NEFT/IMPS/UPI transfers</li>
+        <li>Access to 500+ branches nationwide</li>
+        <li>CA-assisted ITR filing - first year free</li>
+      </ul>
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=540&q=68&fm=webp&fit=crop" alt="Our team" style="width:100%;border-radius:12px;margin-top:24px;height:175px;object-fit:cover">
+    </div>
+    <div class="auth-card" style="box-shadow:var(--shadow)">
+      <h2>Create Account</h2>
+      <p>It's free and takes under 5 minutes.</p>
+      <form id="sform" onsubmit="submitSignup(event)">
+        <div class="frow2">
+          <div class="fg2"><label>First Name *</label><input type="text" placeholder="Rajesh" required></div>
+          <div class="fg2"><label>Last Name *</label><input type="text" placeholder="Kumar" required></div>
+        </div>
+        <div class="fg2"><label>Mobile Number *</label><input type="tel" placeholder="+91 98765 43210" required></div>
+        <div class="fg2"><label>Email Address *</label><input type="email" placeholder="rajesh@email.com" required></div>
+        <!--<div class="fg2"><label>Account Type *</label>
+          <select required><option value="">Select account type</option><option>Savings Account</option><option>Current Account (Business)</option><option>Salary Account</option></select>
+        </div>-->
+       <div class="fg2"><label>Role *</label>
+          <select name="role" required>
+            <option value="">Select role</option>
+            <option value="customer">Customer</option>
+            <!--<option value="manager">Branch Manager</option>-->
+            <!--<option value="advisor">Financial Advisor</option>-->
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <div class="fg2"><label>Set Password *</label><input type="password" placeholder="Min 8 characters" required minlength="8"></div>
+        <button type="submit" class="fsub">Open Free Account -></button>
+      </form>
+      <div class="asw">Already have an account? <a href="login.html">Login here -></a></div>
+      <p style="font-size:.71rem;color:var(--gray);text-align:center;margin-top:13px">By continuing you agree to our <span style="color:var(--gold);cursor:pointer">Terms of Service</span> and <span style="color:var(--gold);cursor:pointer">Privacy Policy</span>.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!--<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>Phone: 1800 1080 (Toll Free)</span>
+        <span>Email: support@stackly.com</span>
+        <span>Address: Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:16px">
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Facebook">f</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="Twitter">𝕏</a>
+        <a href="404.html" style="color:rgba(255,255,255,.6);font-size:1.2rem" title="LinkedIn">in</a>
+      </div>
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Products</h6>
+      <ul>
+        <li><a href="404.html">Savings Account</a></li>
+        <li><a href="404.html">Credit Cards</a></li>
+        <li><a href="404.html">Loans</a></li>
+        <li><a href="404.html">Fixed Deposits</a></li>
+        <li><a href="404.html">Investments</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Accounting</h6>
+      <ul>
+        <li><a href="404.html">ITR Filing</a></li>
+        <li><a href="404.html">GST Returns</a></li>
+        <li><a href="404.html">Bookkeeping</a></li>
+        <li><a href="404.html">Audit Support</a></li>
+        <li><a href="404.html">Payroll</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>--->
+
+<div class="toast" id="toastEl"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
